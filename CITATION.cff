@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use museai-social-space, please cite it as below."
+type: software
+title: museai-social-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the MuseAi Social space (slug museai-social), saved Dec 10 2026. Static catalog snapshot; the live space is fullstack."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/museai-social-space"
+url: "https://museaibot.github.io/museai-social-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
