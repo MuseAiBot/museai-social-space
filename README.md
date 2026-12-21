@@ -2,8 +2,6 @@
 
 # MuseAi Social — Space backup snapshot
 
-![museai-social-space](assets/hero.svg)
-
 
 This repository is a **backup snapshot** of the Muse space **MuseAi Social** (slug `museai-social`), saved **Dec 10, 2026** in case the space is lost.
 
