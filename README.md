@@ -1,3 +1,5 @@
+> Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
+
 # MuseAi Social — Space backup snapshot
 
 ![museai-social-space](assets/hero.svg)
